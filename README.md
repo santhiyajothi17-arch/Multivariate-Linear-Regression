@@ -4,21 +4,18 @@ To write a python program to implement multivariate linear regression and predic
 ## Equipment’s required:
 1.	Hardware – PCs
 2.	Anaconda – Python 3.7 Installation / Moodle-Code Runner
-## Algorithm:
-### Step1
-<br>
 
-### Step2
-<br>
+## **Algorithm:**
 
-### Step3
-<br>
+**Step 1:** Import the required libraries such as NumPy, Matplotlib, Scikit-learn and train_test_split.
 
-### Step4
-<br>
+**Step 2:** Load the diabetes dataset using `load_diabetes()` and separate the input features (X) and target values (y).
 
-### Step5
-<br>
+**Step 3:** Split the dataset into training and testing data using `train_test_split()`.
+
+**Step 4:** Create a Linear Regression model using `LinearRegression()` and train the model using `fit()`.
+
+**Step 5:** Predict the output, calculate the variance score and display the residual error graph using Matplotlib.
 
 ## Program:
 ```
